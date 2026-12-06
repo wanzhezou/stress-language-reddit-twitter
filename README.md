@@ -4,8 +4,7 @@
 
 On Reddit, stress sounds personal: *I, feel, want, can't*. On Twitter, it sounds public: *people, pandemic, mental health*. A few emotional and health-related cues show up on both platforms, but most of the word-level stress signal does not carry over (r = 0.37). This matters for anyone building a stress detector: a model trained on one platform learns how *that* platform talks about stress.
 
-> Group project for **Columbia University GR5067: Natural Language Processing for the Social Sciences** (Fall 2026).
-> Team: Xiang Lei, Jianan Zhang, Wanzhe Zou, Evelyn Huang.
+> Group project for **Columbia University GR5067: Natural Language Processing for the Social Sciences** (Fall 2026), team of four.
 > **This repository contains my part: the project pipeline design and the RQ1 linguistic pattern analysis.** Teammates built the stress detection models and the cross-platform transfer tests.
 
 ---
