@@ -1,0 +1,6 @@
+# Raw data is not redistributed; download it from Kaggle (see data/README.md)
+data/*.xlsx
+data/*.csv
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
